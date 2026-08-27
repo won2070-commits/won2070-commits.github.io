@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "kr.hansung.we",
+    "sha256_cert_fingerprints": ["E3:0A:73:2C:AC:79:E6:9E:16:EB:36:B1:94:9D:6E:96:C9:26:4D:4D:3C:DB:67:A7:A0:CE:91:4D:EF:51:4F:09"]
+  }
+}]
